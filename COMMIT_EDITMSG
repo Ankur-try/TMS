@@ -1,0 +1,8 @@
+chore: add project config
+
+Mode: yolo
+Depth: standard
+Parallelization: enabled
+Workflow agents: research=on, plan_check=on, verifier=on
+
+Co-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>
